@@ -1,1 +1,3 @@
-Welcome to the kiteo-employees wiki!
+Добро пожаловать на вики нового сайта кафедры!
+
+
